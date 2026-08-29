@@ -93,7 +93,7 @@ The **Shapiro-Wilk Test** is used to examine whether the age data follows a norm
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/<your-username>/Titanic-Exploratory-Data-Analysis.git
+git clone https://github.com/Khadijaasif2300/Titanic-Exploratory-Data-Analysis.git
 cd Titanic-Exploratory-Data-Analysis
 ```
 
